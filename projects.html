@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — Abhishek | Power Electronics, Embedded Systems &amp; Web Dev</title>
+  <meta name="description" content="Project work by Abhishek spanning boost converter control, battery management systems, ARM Cortex-M3 assembly, and full-stack web development.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="projects.html">
+  <meta name="theme-color" content="#0A1410">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Projects — Abhishek">
+  <meta property="og:description" content="Boost converter control, BMS, ARM Cortex-M3 assembly, and full-stack web projects.">
+  <meta property="og:url" content="https://example.com/projects.html">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230A1410'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%23CE8A4B' stroke-width='2'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html" aria-label="Abhishek — home">
+        <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+          <rect x="10" y="10" width="20" height="20" rx="2" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--copper)"/>
+          <line x1="4" y1="14" x2="10" y2="14" stroke="currentColor" stroke-width="2" style="color:var(--copper)"/>
+          <line x1="4" y1="20" x2="10" y2="20" stroke="currentColor" stroke-width="2" style="color:var(--copper)"/>
+          <line x1="4" y1="26" x2="10" y2="26" stroke="currentColor" stroke-width="2" style="color:var(--copper)"/>
+          <line x1="30" y1="14" x2="36" y2="14" stroke="currentColor" stroke-width="2" style="color:var(--copper)"/>
+          <line x1="30" y1="20" x2="36" y2="20" stroke="currentColor" stroke-width="2" style="color:var(--copper)"/>
+          <line x1="30" y1="26" x2="36" y2="26" stroke="currentColor" stroke-width="2" style="color:var(--copper)"/>
+        </svg>
+        <span class="logo-text">Abhishek<span class="logo-sub">.dev</span></span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-controls">
+        <button class="theme-toggle" aria-label="Toggle colour theme">
+          <span class="toggle-icon">☀</span>
+          <span class="toggle-label">Light</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobileNav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <section class="page-intro" aria-labelledby="projects-heading">
+      <div class="wrap">
+        <span class="eyebrow">Projects</span>
+        <h1 id="projects-heading">Four modules, two disciplines.</h1>
+        <p class="hero-sub">Each project below is labelled the way a component would be on a schematic — a reference designator for a distinct, self-contained piece of work.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="modules-heading">
+      <div class="wrap">
+        <h2 id="modules-heading" class="visually-hidden">Project list</h2>
+        <div class="module-grid featured">
+
+          <article class="module-card reveal" id="u1">
+            <span class="module-id">U1</span>
+            <h3>Dual-Loop Boost Converter Control</h3>
+            <p>A 12V→24V boost converter with cascaded current and voltage-loop PID/PI control, simulated in MATLAB Simulink and validated with Bode-plot stability analysis.</p>
+            <details>
+              <summary>More detail</summary>
+              <div class="module-detail-body">
+                <p>Built the power stage and dual-loop controller around an inductor of 100–150µH, 470µF output capacitance, and a 20–50kHz switching frequency. Delivered as a 10-page simulation report with waveform and Bode-plot analysis, plus a 21-slide presentation for a three-person student group.</p>
+              </div>
+            </details>
+            <footer class="tag-list">
+              <span class="tag">MATLAB</span>
+              <span class="tag">Simulink</span>
+              <span class="tag">PID/PI Control</span>
+              <span class="tag">Power Electronics</span>
+            </footer>
+          </article>
+
+          <article class="module-card reveal" id="u2">
+            <span class="module-id">U2</span>
+            <h3>BMS Cell-Balancing Integration</h3>
+            <p>Battery management system logic integrated with the boost converter model, using Stateflow to manage cell-balancing behaviour.</p>
+            <details>
+              <summary>More detail</summary>
+              <div class="module-detail-body">
+                <p>Extended the U1 converter model with a state-machine layer in Stateflow that monitors cell voltages and triggers balancing actions, tying power-stage behaviour to battery-pack health.</p>
+              </div>
+            </details>
+            <footer class="tag-list">
+              <span class="tag">Simulink</span>
+              <span class="tag">Stateflow</span>
+              <span class="tag">BMS</span>
+              <span class="tag">Cell Balancing</span>
+            </footer>
+          </article>
+
+          <article class="module-card reveal" id="u3">
+            <span class="module-id">U3</span>
+            <h3>ARM Cortex-M3 Assembly Programs</h3>
+            <p>A set of ARM assembly routines — 64-bit addition, expression evaluation, array summation, and arithmetic sequence generation — written and debugged in Keil µVision5.</p>
+            <details>
+              <summary>More detail</summary>
+              <div class="module-detail-body">
+                <p>Each routine is paired with a flowchart and a debugger-output table tracing register and memory state, as part of an Advanced Microcontroller &amp; ARM Processors assignment.</p>
+              </div>
+            </details>
+            <footer class="tag-list">
+              <span class="tag">ARM Cortex-M3</span>
+              <span class="tag">Assembly</span>
+              <span class="tag">Keil µVision5</span>
+            </footer>
+          </article>
+
+          <article class="module-card reveal" id="u4">
+            <span class="module-id">U4</span>
+            <h3>Lumo Candles — E-commerce Front End</h3>
+            <p>A password-protected homepage for a fictional candle brand, built in HTML, CSS, and JavaScript and deployable on Render.</p>
+            <details>
+              <summary>More detail</summary>
+              <div class="module-detail-body">
+                <p>Built as a front-end development exercise: a styled product homepage with client-side access gating, structured for static hosting and deployment.</p>
+              </div>
+            </details>
+            <footer class="tag-list">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">Render</span>
+            </footer>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 Abhishek. Built with semantic HTML5 &amp; a focus on accessibility.</p>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="mailto:replace-with-your-email@example.com">Email</a></li>
+          <li><a href="#" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="#" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll to top">↑</button>
+  <script src="js/script.js"></script>
+</body>
+</html>
